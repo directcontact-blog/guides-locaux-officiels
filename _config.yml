@@ -1,0 +1,6 @@
+title: "Guides Pratiques & Dossiers Locaux"
+url: "https://directcontact-blog.github.io/guides-locaux-officiels"
+baseurl: ""
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
